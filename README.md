@@ -60,6 +60,11 @@ Cross-platform username checks and profile discovery.
 https://www.xing.com/en  
 European professional networking OSINT target.
 
+### **UserSearch.com**  
+https://usersearch.com/  
+Username, email and phone research with integrated premium data; some username searches are free, while full access requires an account and premium data is paid.
+
+
 ---
 
 ## Cryptocurrency & Blockchain Analysis
