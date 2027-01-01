@@ -72,6 +72,12 @@ Collection of wallet, blockchain, and crypto investigation tools.
 https://beaconcha.in  
 Wallet, validator, and transaction research.
 
+### **Open Blockchain AML**
+
+https://github.com/randomfish-svg/Open-Blockchain-AML
+
+Check wallet addresses against sanctions lists and inspect direct transfers in a graph.
+
 ### **WalletExplorer**  
 https://www.walletexplorer.com  
 Bitcoin wallet clustering and attribution.
